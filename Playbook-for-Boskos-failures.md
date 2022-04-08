@@ -1,0 +1,1 @@
+Need to update this page with tips in : https://github.com/kubernetes/k8s.io/issues/3600
